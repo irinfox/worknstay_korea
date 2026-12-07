@@ -50,12 +50,12 @@
       "source": "kto"
     }
   },
-  "Dong-gu": {
+  "Jemulpo-gu": {
     "file": "baedari-bookstore-alley.jpg",
     "titleEn": "Baedari Secondhand Bookstore Alley",
     "titleKo": "배다리 헌책방 골목",
-    "cityEn": "Dong-gu, Incheon",
-    "cityKo": "동구, 인천광역시",
+    "cityEn": "Jemulpo-gu, Incheon",
+    "cityKo": "제물포구, 인천광역시",
     "source": "PhotoGalleryService1",
     "galContentId": "2599313",
     "credit": {
