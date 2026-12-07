@@ -21,7 +21,7 @@
     "nameKo": "강화군",
     "lat": 37.75,
     "lng": 126.49,
-    "blurb": "Incheon county with a distinct rural, historic character — a population-decline-designated area inside the capital-tier region (MOIS-confirmed 2026-08-18).",
+    "blurb": "Incheon county with a distinct rural, historic character — a population-decline-designated area inside the capital-tier region.",
     "otherWorkspaces": [{ "name": "Study cafés" }],
     "studyCafeSearch": {"place": "인천 강화군"},
     "ktoLDongRegnCd": "28",
@@ -345,13 +345,12 @@
         "kind": "coworking · community",
         "url": "https://mindtouch.ai/en/hinomad-lab",
         "instagram": "hinomad",
-        "microcopy": "Opening in November",
         "address": "2F, 114-1 Jungang-ro, Sokcho-si, Gangwon-do",
-        "addressKo": "",
-        "mapUrl": "",
+        "addressKo": "강원 속초시 중앙로 114-1 2층",
+        "mapUrl": "https://naver.me/5dhziKIx",
         "source": "",
-        "actualizedAt": "2026-10-13",
-        "note": "Opening in November."
+        "actualizedAt": "2026-12-07",
+        "note": ""
       }
     ]
   },
