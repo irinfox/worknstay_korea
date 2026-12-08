@@ -20,7 +20,7 @@ WITH excluded(page_load_id) AS (
     ('7957d339-453c-422a-86a6-a599395ef967')
 ),
 filtered_events AS (
-  SELECT page_load_id, ts_utc,  event_name, prev_page_type, params
+  SELECT page_load_id, ts_utc, event_name, prev_page_type, params
   FROM events
   WHERE env = 'production'
     AND is_likely_bot = 0
@@ -57,7 +57,7 @@ page_loads AS (
       MAX(
         CASE
           WHEN event_name NOT IN ('page_view', 'js_error',
-		                  'not_found', 'section_seen') THEN 1
+                                  'not_found', 'section_seen') THEN 1
           WHEN event_name = 'page_view'
             AND prev_page_type IS NOT NULL
             AND prev_page_type <> 'external' THEN 1
