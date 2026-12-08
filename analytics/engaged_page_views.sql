@@ -19,14 +19,8 @@ WITH excluded(page_load_id) AS (
     ('86d02c9d-ce83-4958-b6ee-a7657787874c'),
     ('7957d339-453c-422a-86a6-a599395ef967')
 ),
-
 filtered_events AS (
-  SELECT
-    page_load_id,
-    ts_utc,
-    event_name,
-    prev_page_type,
-    params
+  SELECT page_load_id, ts_utc,  event_name, prev_page_type, params
   FROM events
   WHERE env = 'production'
     AND is_likely_bot = 0
@@ -54,7 +48,6 @@ filtered_events AS (
       AND COALESCE(device_category, '') = 'mobile'
     )
 ),
-
 page_loads AS (
   SELECT
     DATE(MIN(ts_utc)) AS day,
@@ -78,14 +71,10 @@ page_loads AS (
   FROM filtered_events
   GROUP BY page_load_id
 ),
-
 date_bounds AS (
-  SELECT
-    MIN(day) AS min_day,
-    MAX(day) AS max_day
+  SELECT MIN(day) AS min_day, MAX(day) AS max_day
   FROM page_loads
 )
-
 SELECT
   MAX(DATE(p.day, 'weekday 0', '-6 days'), b.min_day) AS week_start,
   MIN(DATE(p.day, 'weekday 0'), b.max_day) AS week_end,
