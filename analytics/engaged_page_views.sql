@@ -56,7 +56,8 @@ page_loads AS (
       -- at least one event counts as an action
       MAX(
         CASE
-          WHEN event_name NOT IN ('page_view', 'js_error', 'not_found', 'section_seen') THEN 1
+          WHEN event_name NOT IN ('page_view', 'js_error',
+		                  'not_found', 'section_seen') THEN 1
           WHEN event_name = 'page_view'
             AND prev_page_type IS NOT NULL
             AND prev_page_type <> 'external' THEN 1
